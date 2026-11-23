@@ -121,7 +121,7 @@ In einigen Datentabellen kann es vorkommen, dass Namen falsch oder verdreht eing
 > edit -> apply
 
 - Innerhalb des kleinen **Facet-Fensters** mit der Maus über Jennifer Höhne schweben und auf `edit` klicken
-- Reihenfolges des Namens ändern, auf `apply` clicken
+- Reihenfolge des Namens ändern, auf `apply` klicken
 
         {{3}}
 
@@ -131,7 +131,7 @@ weitere Möglichkeit:
 
 - Runterscrollen zu Wurst, Wurst, Hans und auf den Namen klicken
 - Beide Zeilen sind rechts im großen Fenster nun sichtbar
-- Mit der Maus über Wurst, Hans schweben und auf der rechten Seite auf include clicken
+- Mit der Maus über Wurst, Hans schweben und auf der rechten Seite auf Include klicken
 - alle drei Zeilen sind nun im großen Fenster sichtbar ausgewählt
 - innerhalb der Tabelle mit der Maus über Wurst, Wurst, Hans schweben und auf edit klicken
 - den doppelten Nachnamen löschen, auf Apply to all identical cells klicken
@@ -252,7 +252,7 @@ weitere Möglichkeit:
 > Spalte "ID" -> Facet -> Text Facet
 
 - Eine kurze Übung, um den Ablauf von Undo/Redo zu erklären und auch, um das Auffinden von Duplikaten bei ID zu erklären
-- Ganz nach vorne zur Splate "ID" gehen und vom Dropdown zu **Facet** und dann dem nächsten Dropdown nach rechts folgen und **Text Facet** auswählen.
+- Ganz nach vorne zur Spalte "ID" gehen und vom Dropdown zu **Facet** und dann dem nächsten Dropdown nach rechts folgen und **Text Facet** auswählen.
 - Dort links im kleinen Fenster auf die ID **010-UR_R-27:1** klicken, diese Zeile wird im großen Fenster angezeigt, dort auf das Feld und **edit** klicken.
 - Die ausgewählte ID kopieren, im Popup auf Cancel drücken und im kleinen Facet Fenster durch das klicken auf die orange markierte ID Nummer die Auswahl rückgängig machen.
 - Im kleinen Facet Fenster nun mit der Maus über der ID **011-UR\_R-23:1** hovern, rechts davon auf edit klicken und die zuvor kopierte ID **010-UR_R-27:1** einfügen und auf Apply klicken.
@@ -278,39 +278,16 @@ weitere Möglichkeit:
 
         {{1}}
 
-> Spalte "Bild" -> Edit cells -> Split multi-valued cells
-
-- Mit diesem Beispiel tasten wir uns an Expressions und erste einfache Tricks zum verändern von Inhalten ran
-- Die Spalte "Bild" mit allen Links finden und über das Dropdown Menü **Edit cells** und dort dann **Split multi-valued cells** auswählen
-- Auswahl bei **"by Separator"** lassen und in das freie Feld folgendes dort genutztes Trennzeichen einfügen und ein **Häkchen** ☑️ bei **regular expression** setzen:
-
-    ` , `
-- Auf OK klicken
-- Durch diese Aktion sind bei mehrfachen Werten in der Spalte, die in ihrer Zelle durch ein Komma getrennt waren, neue Zeilen entstanden
-- Dies kann man bei einem Vergleich durch Auswahl oben links zwischen **rows** (in diesem Fall 48) und **records** (42) sehen
-
-        {{2}}
-
 > Spalte "Bild" -> Edit cells -> Transform...
 
-- Wieder in der Spalte "Bild" über das Dropdown Menü **Edit cells** und dort dann **Transform...** auswählen
+- Mit diesem Beispiel tasten wir uns an Expressions und erste einfache Tricks zum Verändern von Inhalten ran
+- In der Spalte "Bild" über das Dropdown Menü **Edit cells** und dort dann **Transform...** auswählen
 - In das farblich hervorgehobene Feld, in dem Value steht, für folgende Funktion einfügen:
 
 `value.replace("%20","")`
 
 - Auf OK klicken
-- **Erklärung:** Einige der Links waren fehlerhaft (z.B. Reihe 2, Christus am Kreuz), es wurden maschinenlesbare Leerzeichen eingetragen (%20), die einen Link dadurch falsch weitergeleitet haben. Mit der eingetragenen Funktion haben wir den Value (Wert) Leerzeichen, der in der Klammer durch die zwei Anführungszeichen markiert ist `("%20")` ersetzt und durch die Wegnahme des maschinelesbaren Leerzeichens`("")` den Link wieder zusammengefügt.
-- Alle Links wurden erst getrennt, dann konnte die komplette Spalte kontrolliert werden und mit dieser Funktion wurden alle "kaputten Links" in dieser Spalte repariert
-
-        {{3}}
-
-> Spalte "Bild" -> Edit cells -> Join multi-valued cells
-
-- Damit alle Werte wieder zu ihren korrekten Zeilen und IDs passen, müssen die getrennten Werte wieder zusammengebracht werden
-- Über das Dropdown Menü **Edit cells** und dort dann **Join multi-valued cells** auswählen
-- im Pop-up wird automatisch schon ein Komma angegeben, dies kann so übernommen werden
-- Es sind wieder 42 rows und 42 records vorhanden
-- Join arbeitet immer pro record, so kommt wieder zusammen, was vorher zusammen war
+- **Erklärung:** Einige der Links waren fehlerhaft (z.B. Reihe 2, Christus am Kreuz), es wurden ein maschinenlesbares Leerzeichen eingetragen, also das Zeichen "%20". Dies hat den Link dadurch fehlerhaft gemacht. Mit der eingetragenen Funktion löschen wir den Value (Wert) des falschen Leerzeichens, der in der Klammer durch die zwei Anführungszeichen markiert ist `("%20")` in dem wir den Wert mit nichts erstzen, also nur zwei nebeneinander geschriebene Anführungszeichen. Wir ersetzen also `("%20")` mit `("")` und stellen den korrekten Link her.
 
 ---
 
@@ -411,7 +388,7 @@ Zu Höhe: 17cm, Durchmesser: 13cm ändern und auf Apply klicken.
 -- Oder --
 Im kleinen Facet Fenster auf H.: 17cm, Dm.: 13cm klicken, 
 die Zeile erscheint nun im großen Fenster. 
-In der Spalte rechst neben dem Wert auf das blau aufleuchtende edit klicken 
+In der Spalte rechts neben dem Wert auf das blau aufleuchtende edit klicken 
 und Wert Höhe: 17cm, Durchmesser: 13cm ändern und auf Apply klicken. 
 Im Facet Fenster rechts oben auf reset drücken.
 
@@ -426,7 +403,7 @@ Korrekturen erfolgreich durchgeführt.
 - Oben im Feld neuen Spalten Namen einfügen, für dieses Beispiel **Länge Wert** eingeben
 - Innerhalb des Expression Feldes folgende Funktion einfügen und OK drücken:
 
-    `value.match(/.*Länge:\s?(\d+,?\d+)\s?(mm|cm|m).*/)[0]`
+    `value.match(/.*Länge:\s?(\d+(,\d+)?)\s?(mm|cm|m).*/)[0]`
 
 **Erklärung:**
 
@@ -436,36 +413,38 @@ Korrekturen erfolgreich durchgeführt.
 | Länge:     | Sucht den genauen Text „Länge:“                                                              |
 | \\s?       | Ein optionaler Leerraum nach „Länge:“                                                        |
 | \\d+       | Sucht und erfordert mindestens eine Ziffer (ganze Zahl wie 12, 456 usw.)                     |
-| ,?\\d+     | optional gefolgt von einem Komma mit einer weiteren Zahlenfolge (z.B. ,45 für Dezimalzahlen) |
+| (,?\\d+)?     | optional gefolgt von einem Komma mit einer weiteren Zahlenfolge (z.B. ,45 für Dezimalzahlen) |
 | (mm\|cm\|m) | Erwartet, dass der Text mit "mm", "cm“ oder "m" endet                                        |
 | \[0\]      | Aus dem entstandenen Array wird der erste übereinstimmende Wert mit \[0\] gewählt            |
 
 
 
 - Aus der Spalte "Messung" wurden nur die Längenangaben extrahiert
-- Durch das Wiederholen dieser Funktion, aber dem Ändern des Arrays, also anstatt **[0]** eine **[1]** einsetzen, ergibt folgende Funktion `value.match(/.*Länge:\s?(\d+,?\d+)\s?(mm|cm|m).*/)[1]` , dadurch wird die Maßeinheit gefiltert.
-- Dafpr wieder über das Dropdown Menü **Edit column** und dort dann **Add column based on this column ...** auswählen, **Länge Einheit** eingeben und die Funktion mit dem geänderten Array Wert eingeben.
+- Durch das Wiederholen dieser Funktion, aber dem Ändern des Arrays, also anstatt **[0]** eine **[2]** einsetzen, ergibt folgende Funktion `value.match(/.*Länge:\s?(\d+(,\d+)?)\s?(mm|cm|m).*/)[2]` , dadurch wird die Maßeinheit gefiltert.
+- 
+- Dafür wieder über das Dropdown Menü **Edit column** und dort dann **Add column based on this column ...** auswählen, **Länge Einheit** eingeben und die Funktion mit dem geänderten Array Wert eingeben.
 - Diese Funktion kann man zudem durch das Austauschen der Wörter mit den Angaben für Breite, Höhe und Durchmesser wiederholen.
 
-- Um die Spalte **Gewicht** zu erstellen, die Schritte wiederholen und folgende Funktionen einfügen:
+- Um die Spalte **Gewicht** zu erstellen, die Schritte wiederholen und folgende Funktionen einfügen.
+- 
 
-  Spalte "Gewicht Wert":  `value.match(/.*Gewicht:\s?(\d+,?\d+)\s?(g|kg).*/)[0]`
+  Spalte "Gewicht Wert":  `value.match(/.*Gewicht:\s?(\d+(,\d+)?)\s?(g|kg).*/)[0]`
 
-  Spalte "Gewicht Einheit": `value.match(/.*Gewicht:\s?(\d+,?\d+)\s?(g|kg).*/)[1]`
+  Spalte "Gewicht Einheit": `value.match(/.*Gewicht:\s?(\d+(,\d+)?)\s?(g|kg).*/)[2]`
 
         {{3}}
 
 >**Frage:** Wenn die Spalten für Breite erstellt werden sollen, wie lauten die Funktionen?
 
 ```  -Lösung
-value.match(/.*Breite:\s?(\d+,?\d+)\s?(mm|cm|m).*/)[0]
+value.match(/.*Breite:\s?(\d+(,\d+)?)\s?(mm|cm|m).*/)[0]
 
-value.match(/.*Breite:\s?(\d+,?\d+)\s?(mm|cm|m).*/)[1]
+value.match(/.*Breite:\s?(\d+(,\d+)?)\s?(mm|cm|m).*/)[2]
 ```
 
 ---
 
-### 9. Einfache Datenvisualiserung in OpenRefine
+### 9. Einfache Datenvisualisierung in OpenRefine
 
 Für eine kurze Übersicht können vor allem Zahlen und Datumsangaben in OpenRefine vereinfacht visualisiert werden. Je nach Datenlage können eine Histogram oder eine Scatterplot Darstellung erstellt werden.
 
@@ -499,7 +478,7 @@ Für eine kurze Übersicht können vor allem Zahlen und Datumsangaben in OpenRef
 - um die Jahreszahlen mit anderen Zahlen vergleichen zu können, müssen wir diese erst wieder vom Valuetyp Datum zum Valuetyp Zahl umwandeln
 - da wir unsere Spalte nicht ändern und die Datumswerte verlieren wollen, erstellen wir eine neue Spalte für die Jahreszahlen
 - über **Edit column** und **Add column based on this column...** kommen wir wieder zu den Expressions
-- hier wird nun einen Titel (Jahr Fotodokumentation) und folgende Funktion eingegeben:
+- hier wird nun ein Titel (Jahr Fotodokumentation) und folgende Funktion eingegeben:
 
 `value.split("-")[0].toNumber()`
 
@@ -616,7 +595,7 @@ Für eine kurze Übersicht können vor allem Zahlen und Datumsangaben in OpenRef
 - Das Dropdown Menü lässt einen dann das Format wählen, z. B.:
 
   - "Comma-separated value (.csv)" für möglichst universelle Weiterverarbeitung (kann Probleme mit Umlauten und Sonderzeichen in Excel geben)
-  - "Excel (.xls)" wenn es in gängigen Tabellenkalkulationen möglichst reibungslos funkionieren soll
+  - "Excel (.xls)" wenn es in gängigen Tabellenkalkulationen möglichst reibungslos funktionieren soll
   - "Custom tabular" wenn man genau einstellen möchte, welche Spalten in welcher Zeichenkodierung und mit welchen Trennzeichen in welches Zielformat exportiert werden sollen
 
 ---
@@ -637,7 +616,7 @@ In diesem Kapitel sind die wichtigsten Links und weiterführende Tutorials zu fi
 
 > [Offizielle Dokumentation (Englisch)](https://openrefine.org/docs)
 
-Hier können alle wichtigen Schritte in OpenRefine nachgeschlagen werden, die Dokumetation ist auf Englisch, kann aber innerhalb des Browsers (wenn möglich) übersetzt werden.
+Hier können alle wichtigen Schritte in OpenRefine nachgeschlagen werden, die Dokumentation ist auf Englisch, kann aber innerhalb des Browsers (wenn möglich) übersetzt werden.
 
 Es ist allgemein wahrscheinlich einfacher, die Spracheinstellung bei OpenRefine auf Englisch zu lassen, somit lassen sich Probleme und Fragen einfacher lösen. Die Community von OpenRefine ist groß und viele Fragen und Antworten können im [OpenRefine Forum](https://forum.openrefine.org/) gefunden werden.
 
@@ -672,7 +651,7 @@ von Daten zu Wikimedia Commons
 
 Mit OpenRefine Daten aus dem Web laden und verarbeiten
 
-- Turorial (Englisch): https://programminghistorian.org/en/lessons/fetch-and-parse-data-with-openrefine
+- Tutorial (Englisch): https://programminghistorian.org/en/lessons/fetch-and-parse-data-with-openrefine
 
 ### Regex und GREL
 
@@ -692,7 +671,7 @@ Vielen Dank für das Interesse am [SODa](https://sammlungen.io/) Angebot. Damit 
 
 ---
 
-Weitere SODa Selbstlernkurse sind auf unserer [**Knowlegbase**](https://sammlungen.io/kb/kb-suche?combine=&format%5B64%5D=64) zu finden.
+Weitere SODa Selbstlernkurse sind auf unserer [**Knowledgebase**](https://sammlungen.io/kb/kb-suche?combine=&format%5B64%5D=64) zu finden.
 
 Informationen und alle Module zu unserem SODa Basiskurs gibt es auf der [**SODa Basiskurs Seite**](https://sammlungen.io/kb/fdm/soda-basiskurs)**.**
 
@@ -700,7 +679,7 @@ Informationen und alle Module zu unserem SODa Basiskurs gibt es auf der [**SODa 
 
 **Weitere Fragen?**
 
-Der **SODa Helpdesk** hilft bei allen Fragen rund um die Arbeit mit Daten an (Universitäts-)Sammlungen, zu Selbtlernkursen oder Workshops und bietet einen direkten Kontakt zum SODa Team in allen Belangen rund um Sammlungsdigitalisierung und Objektdaten an.
+Der **SODa Helpdesk** hilft bei allen Fragen rund um die Arbeit mit Daten an (Universitäts-)Sammlungen, zu Selbstlernkursen oder Workshops und bietet einen direkten Kontakt zum SODa Team in allen Belangen rund um Sammlungsdigitalisierung und Objektdaten an.
 
 [**soda@sammlungen.io**](mailto:soda@sammlungen.io)
 
