@@ -289,6 +289,8 @@ weitere Möglichkeit:
 - Auf OK klicken
 - **Erklärung:** Einige der Links waren fehlerhaft (z.B. Reihe 2, Christus am Kreuz), es wurden ein maschinenlesbares Leerzeichen eingetragen, also das Zeichen "%20". Dies hat den Link dadurch fehlerhaft gemacht. Mit der eingetragenen Funktion löschen wir den Value (Wert) des falschen Leerzeichens, der in der Klammer durch die zwei Anführungszeichen markiert ist `("%20")` in dem wir den Wert mit nichts erstzen, also nur zwei nebeneinander geschriebene Anführungszeichen. Wir ersetzen also `("%20")` mit `("")` und stellen den korrekten Link her.
 
+![Leerzeichen in URL](img/Leerzeichen.png "Abb. 4: Beim Öffnen das kaputten Links sieht man das Leerzeichen in der URL")
+
 ---
 
 ### 6. Clustern von Begriffen zur Vereinheitlichung von Schreibweisen
@@ -344,7 +346,7 @@ weitere Möglichkeit:
 - beim ersten gesuchten Zeichen, dem Bindestrich `("-")` wird das zweite Array [1] gewählt 
 - und direkt auf dem Ergebnis aufbauend wird beim zweiten gesuchten Zeichen, dem Unterstrich `("_")` das erste Array [0] gewählt. 
 
-![Erklärung der Expression](img/SammlungsID-Expression.png "Abb. 4: Erklärung der Funktion")
+![Erklärung der Expression](img/SammlungsID-Expression.png "Abb. 5: Erklärung der Funktion")
 
         {{3}}
 > Spalte "ID" -> Edit column -> Add column based on this column ... `?`
@@ -420,17 +422,20 @@ Korrekturen erfolgreich durchgeführt.
 
 
 - Aus der Spalte "Messung" wurden nur die Längenangaben extrahiert
-- Durch das Wiederholen dieser Funktion, aber dem Ändern des Arrays, also anstatt **[0]** eine **[2]** einsetzen, ergibt folgende Funktion `value.match(/.*Länge:\s?(\d+(,\d+)?)\s?(mm|cm|m).*/)[2]` , dadurch wird die Maßeinheit gefiltert.
-- 
+- Durch das Wiederholen dieser Funktion, aber dem Ändern des Arrays, also anstatt **[0]** eine **[2]** einsetzen, ergibt folgende Funktion `value.match(/.*Länge:\s?(\d+(,\d+)?)\s?(mm|cm|m).*/)[2]`, dadurch wird die Maßeinheit gefiltert.
 - Dafür wieder über das Dropdown Menü **Edit column** und dort dann **Add column based on this column ...** auswählen, **Länge Einheit** eingeben und die Funktion mit dem geänderten Array Wert eingeben.
 - Diese Funktion kann man zudem durch das Austauschen der Wörter mit den Angaben für Breite, Höhe und Durchmesser wiederholen.
 
-- Um die Spalte **Gewicht** zu erstellen, die Schritte wiederholen und folgende Funktionen einfügen.
-- 
+- Um die Spalte **Gewicht** zu erstellen, die Schritte wiederholen und die Funktionen einfügen.
+- Damit man die Funktionen nicht abtippen oder kopieren muss, kann man bei OpenRefine schon genutzte Funktionen wieder einfügen, denn es gibt einen gespeicherten Verlauf.
+- Im Transform Fenster, egal ob man dieses aufruft über **Transform ...** oder **Add column based on this column ...**, findet man im unteren Teil mehrere Tabs. Der offene zeigt die Preview, also die aktuelle Spalte und die Spalte nach Anwendung der Funktion. Rechts daneben gibt es den Tab **History**, dort sind alle bisher genutzten Funktionen zu finden, bei klicken auf **Reuse** wird die Funktion automatisch in das Expression Feld oben eingefügt. 
+- Zusätzlich gibt es auch den Tab **Starred**, dort tauchen diejenigen Funktionen auf, die schon genutzt wurden und im Verlauf (also dem History Tab) mit einem Sternchen markiert wurden. 
 
   Spalte "Gewicht Wert":  `value.match(/.*Gewicht:\s?(\d+(,\d+)?)\s?(g|kg).*/)[0]`
 
   Spalte "Gewicht Einheit": `value.match(/.*Gewicht:\s?(\d+(,\d+)?)\s?(g|kg).*/)[2]`
+
+![Wiederverwendung von Expressions](img/History.png "Abb. 6: Wiederverwendung von Expressions")
 
         {{3}}
 
@@ -499,7 +504,7 @@ Für eine kurze Übersicht können vor allem Zahlen und Datumsangaben in OpenRef
 - das daraus entstehende Rechteck ergibt das Feld der Auswahl
 - damit können bestimmte Punkte oder auch Ausreißer markiert und herausgesucht werden
 
-![Auswahl im Scatterplot](img/Scatterplot.png "Abb. 5: Auswahl im Scatterplot")
+![Auswahl im Scatterplot](img/Scatterplot.png "Abb. 7: Auswahl im Scatterplot")
 
 💡 im Plot in der Seitenleiste können die Einstellungen noch geändert werden
 
@@ -554,7 +559,7 @@ Für eine kurze Übersicht können vor allem Zahlen und Datumsangaben in OpenRef
 - Für diese Übung kann alles beibehalten und einfach unten rechts **Start reconciling...** ausgewählt werden.
 - In Abb. 6 werden die einzelnen Felder des Reconciling Fensters erklärt.
 
-![Erklärung der GND Reconciling Einstellungen](img/GNDReconciling_OpenRefine.png "Abb. 6: GND Reconciling Einstellungen")
+![Erklärung der GND Reconciling Einstellungen](img/GNDReconciling_OpenRefine.png "Abb. 8: GND Reconciling Einstellungen")
 
         {{2}}
 
