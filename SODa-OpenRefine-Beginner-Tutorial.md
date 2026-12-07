@@ -6,12 +6,15 @@ date:       2026-09-08
 version:    2.1
 language:   de
 mode:       Textbook
+classroom:  disable
+sharing:    false
 dark:       false
 
 link:       https://cdn.jsdelivr.net/gh/soda-collections-objects-data-literacy/OpenRefine-Beginner-Tutorial@main/theme.css
             https://fonts.googleapis.com/css?family=Noto+Sans
 
 repository: https://github.com/soda-collections-objects-data-literacy/OpenRefine-Beginner-Tutorial 
+file:       
 license:    CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ 
 
 icon:       /img/SODa-Logo_Wort-Bild_RGB.png
