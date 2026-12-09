@@ -6,7 +6,7 @@ date:       2026-09-08
 version:    2.1
 language:   de
 mode:       Textbook
-classroom:  disable
+classroom:  false
 sharing:    false
 dark:       false
 
